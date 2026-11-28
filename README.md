@@ -4,12 +4,10 @@ Hi! My name is Lovensky and I am a developer and also interested in reverse engi
 ## Languages:
 * HTML
 * CSS (doesn't count?)
-* Python
-* Bash
 
 ## I am currently learning:
-* C++
-* C
+* Python
+* Bash
 
 ## Status:
 Active
