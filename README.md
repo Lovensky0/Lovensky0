@@ -4,13 +4,12 @@ Hi! My name is Lovensky and I am a developer and also interested in reverse engi
 ## Languages:
 * HTML
 * CSS (doesn't count?)
+* Python
+* Bash
 
 ## I am currently learning:
-* Typescript (tsx)
-* Javascript
+* C++
+* C
 
-## I am currently working on:
-[siebord.wasm](https://lovensky.lol) - the source code for my official website.
-
-# website
-learn more about --> [lovensky](https://lovensky.lol) (working on it at the moment)
+## Status:
+Active
