@@ -1,2 +1,2 @@
 ## Hey there!
-i like to code
+i like to code and modding chromebooks
