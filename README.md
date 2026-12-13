@@ -5,6 +5,7 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * MacOS
 * Visual Studio Code
 * PyCharm (sometimes.)
+* JetBrains IDE
 
 ## Who am I:
 * My name is Lovensky (discord: Loganz)
