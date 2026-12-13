@@ -17,7 +17,7 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * Discord: Loganz (@ryder.willis)
 
 ## Socials:
-* guns.lol: guns.lol/loganz0
+* guns.lol: https://guns.lol/loganz0
 
 ## Languages:
 * Python (learning)
