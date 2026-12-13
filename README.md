@@ -5,11 +5,6 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * MacOS
 * Visual Studio Code
 * PyCharm (sometimes.)
-<details>
- <summary>Uses</summary>
-  dreamland.js (sometimes)
-  
-</details>
 
 ## Who am I:
 * My name is Lovensky (discord: Loganz)
@@ -20,6 +15,9 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 
 ## Contact Me:
 * Discord: Loganz (@ryder.willis)
+
+## Socials:
+* guns.lol: guns.lol/loganz0
 
 ## Languages:
 * Python (learning)
