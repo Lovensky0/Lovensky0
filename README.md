@@ -14,7 +14,7 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 ## Who am I:
 * My name is Lovensky (discord: Loganz)
 * I like to program a lot
-* I also like chromebooks and running tests on them
+* I really like chromebooks and running tests on them
 * I also really like decompiling games and reverse engineering
 * i am a student
 
