@@ -19,6 +19,3 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 
 ## Socials:
 * guns.lol: https://guns.lol/loganz0
-
-## Languages:
-* Python (learning)
