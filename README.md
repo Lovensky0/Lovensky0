@@ -6,8 +6,7 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * Visual Studio Code
 * PyCharm (sometimes.)
 <details>
-  Uses 
- <details>
-   
-  </details>
+ <summary>Uses</summary>
+  dreamland.js (sometimes)
+  
 </details>
