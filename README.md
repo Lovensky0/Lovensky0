@@ -18,6 +18,9 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * I also really like decompiling games and reverse engineering
 * i am a student
 
+## Contact Me:
+* Discord: Loganz (@ryder.willis)
+
 ## Languages:
 * Python (pretty good at it)
 
