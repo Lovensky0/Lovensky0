@@ -15,4 +15,4 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * guns.lol: https://guns.lol/loganz0
 
 ## USES:
-<img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/e31fbeaf-87fc-4d38-8683-1187be1035c8" />
+<img width="82" height="82" alt="image" src="https://github.com/user-attachments/assets/e31fbeaf-87fc-4d38-8683-1187be1035c8" />
