@@ -10,6 +10,7 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 
 ## Contact Me:
 * Discord: Loganz (@ryder.willis)
+* email: nosovietunion@gmail.com (no stands for north)
 
 ## Socials:
 * guns.lol: https://guns.lol/loganz0
