@@ -8,9 +8,6 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * I really like Chromebooks and running tests on them
 * I am a student
 
-## Languages:
-* Golang
-
 
 ## Contact Me:
 * Discord: Winesch (@ryder.willis)
