@@ -9,7 +9,7 @@ i like to code and modding chromebooks and i also like to test on chromebooks an
 * I am a student
 
 ## Contact Me:
-* Discord: Loganz (@ryder.willis)
+* Discord: Winesch (@ryder.willis)
 * email: winesch.dev@gmail.com
 
 ## Socials:
