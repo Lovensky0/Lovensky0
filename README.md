@@ -8,6 +8,8 @@ i like to code.
 * I really like Chromebooks and running tests on them
 * I am a student
 
+## Website.md:
+https://lovensky0.github.io/portfolio/
 
 ## Contact Me:
 * Discord: Winesch (@ryder.willis)
