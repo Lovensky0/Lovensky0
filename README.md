@@ -3,5 +3,5 @@
 * I am interested in web development and using git.
 * I also really like to draw and make art_
 ## Languages that i know:
-I am pretty proficient in some languages, but i pick things up quickly.
+I am pretty proficient & decent in some languages, but i pick things up quickly.
 * Python (learning)
