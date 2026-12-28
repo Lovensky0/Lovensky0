@@ -4,4 +4,5 @@
 * I also really like to draw and make art_
 ## Languages that i know:
 I am pretty proficient & decent in some languages, but i pick things up quickly.
-* Python (learning)
+I am definitely a frontend developer (and some backend).
+* HTML + CSS (learning)
