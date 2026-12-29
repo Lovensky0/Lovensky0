@@ -1,5 +1,5 @@
 ## Who am I:
-* My name is Hazel.
+* My name is Hazel. (lovensky)
 * I am interested in web development and using git.
 * I also really like to draw and make art_
 ## Languages that i know:
