@@ -6,4 +6,3 @@
 I am pretty proficient & decent in some languages, but i pick things up quickly.
 I am definitely a frontend developer (and some backend).
 * Python (pretty good at it)
-* JS (decent, but getting better!)
