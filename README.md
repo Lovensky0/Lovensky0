@@ -5,5 +5,5 @@
 ## Languages that i know:
 I am quite proficient & decent in some languages, but i pick things up quickly.
 I am definitely a frontend developer (and some backend).
-* JS (learning, decent)
-* Python (learning)
+* JS (learning)
+* Python (learning, decent)
