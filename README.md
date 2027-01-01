@@ -5,5 +5,4 @@
 ## Languages that i know:
 I am quite proficient & decent in some languages, but i pick things up quickly.
 I am definitely a frontend developer (and some backend).
-* basics of web development (learning)
-* JS (learning)
+* C++
